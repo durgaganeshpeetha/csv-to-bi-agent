@@ -27,8 +27,9 @@ Commerce exports are split across orders, items, payments, reviews, sellers, cus
 - **Retention & CX Triage:** Links low review scores and repeat rates to specific categories so teams can prioritize QA and SLA fixes.
 
 ## 6. Dashboard Preview
-_Screenshots queued to upload into `screenshots/` (`executive-overview.png`, `supply-chain-sla.png`, `customer-reviews.png`)._
-
+![Executive Overview](screenshots/executive-overview.png)
+![Supply Chain & SLA](screenshots/supply-chain-sla.png)
+![Customer & Reviews](screenshots/customer-reviews.png)
 ## 7. Trade-Offs & Guardrails
 - **Cross-filter care:** Bidirectional filtering between `fact_orders` and `Fact_orderitems` works for this model, but larger production schemas should be audited for ambiguity.
 - **Repo hygiene:** Raw/cleaned CSVs, timestamped backups, virtual environments, caches, and `.env` secrets are excluded by `.gitignore`.
